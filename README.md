@@ -2,12 +2,15 @@
 
 A complete, zero-dependency, Eclipse-ready Java OOP & Swing project implementing the OmochaShop UML class diagram and all core **CTIS 221** syllabus requirements.
 
- Project Structure
+## Project Structure
 
 ```
 OmochaShopProject/
-├── .project                                  # Eclipse project descriptor
+├── .settings/                                # Eclipse project settings
 ├── .classpath                                # Eclipse build path (generic JRE)
+├── .gitignore                                # Files Git should not upload
+├── .project                                  # Eclipse project descriptor
+├── README.md                                 # Project documentation
 ├── data/
 │   ├── toys.txt                              # Starter LPS & Sylvanian Families inventory
 │   └── customers.txt                         # Starter registered customers
@@ -43,5 +46,3 @@ OmochaShopProject/
         ├── Sellable.java
         └── ToyFilter.java
 ```
-# CTIS221-project-OmochaShop
-# CTIS221-project-OmochaShop
