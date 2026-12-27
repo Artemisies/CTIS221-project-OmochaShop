@@ -1,26 +1,8 @@
 # OmochaShop - CTIS 221 Object Oriented Programming Final Project
 
-A complete, zero-dependency, Eclipse-ready Java OOP & Swing project implementing the **OmochaShop** UML class diagram and all core **CTIS 221** syllabus requirements.
+A complete, zero-dependency, Eclipse-ready Java OOP & Swing project implementing the OmochaShop UML class diagram and all core **CTIS 221** syllabus requirements.
 
-## How to Import & Run in Eclipse
-
-### Option A: Import Directly from ZIP (Fastest)
-1. Open **Eclipse IDE**.
-2. Go to **File > Import...**
-3. Select **General > Existing Projects into Workspace** and click **Next**.
-4. Choose **Select archive file**, click **Browse...**, and pick `OmochaShopProject.zip`.
-5. Make sure `OmochaShopProject` is checked and click **Finish**.
-
-### Option B: Unzip First
-1. Extract `OmochaShopProject.zip` to your preferred folder.
-2. In Eclipse, go to **File > Import... > General > Existing Projects into Workspace**.
-3. Choose **Select root directory**, pick the extracted `OmochaShopProject` folder, and click **Finish**.
-
-### Running the Project
-* **Full GUI Application (Recommended):** Right-click `src/com/omochashop/main/Main.java` -> **Run As > Java Application**.
-* **Automated Console UML & OOP Test:** Right-click `src/com/omochashop/main/ConsoleTestMain.java` -> **Run As > Java Application**.
-
-## Project Structure
+ Project Structure
 
 ```
 OmochaShopProject/
