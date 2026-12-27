@@ -1,6 +1,6 @@
 # OmochaShop - CTIS 221 Object Oriented Programming Final Project
 
-A complete, zero-dependency, Eclipse-ready Java OOP & Swing project implementing the OmochaShop UML class diagram and all core **CTIS 221** syllabus requirements.
+A complete, zero-dependency, Eclipse-ready Java OOP & Swing project implementing the OmochaShop UML class diagram
 
 ## Project Structure
 
